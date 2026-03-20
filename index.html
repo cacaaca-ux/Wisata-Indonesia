@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wisata Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="overlay">
+    <h1>🌏 Jelajahi Indonesia</h1>
+    <p>Sejarah • Budaya • Wisata Nusantara</p>
+    <input id="search" placeholder="Cari kota..." oninput="filterCity()">
+  </div>
+</header>
+
+<!-- MENU -->
+<div class="menu">
+
+<div class="card" onclick="showCity('bandung')"><img src="BANDUNG1.JPG"><p>Bandung</p></div>
+<div class="card" onclick="showCity('jakarta')"><img src="JAKARTA1.JPG"><p>Jakarta</p></div>
+<div class="card" onclick="showCity('medan')"><img src="MEDAN1.JPG"><p>Medan</p></div>
+<div class="card" onclick="showCity('surabaya')"><img src="SURABAYA1.JPG"><p>Surabaya</p></div>
+<div class="card" onclick="showCity('makassar')"><img src="MAKASSAR1.JPG"><p>Makassar</p></div>
+<div class="card" onclick="showCity('semarang')"><img src="SEMARANG1.JPG"><p>Semarang</p></div>
+<div class="card" onclick="showCity('padang')"><img src="PADANG1.JPG"><p>Padang</p></div>
+<div class="card" onclick="showCity('lombok')"><img src="LOMBOK1.JPG"><p>Lombok</p></div>
+<div class="card" onclick="showCity('malang')"><img src="MALANG1.JPG"><p>Malang</p></div>
+<div class="card" onclick="showCity('papua')"><img src="PAPUA1.JPG"><p>Papua</p></div>
+
+</div>
+
+<div class="container">
+
+<!-- CONTOH 1 (yang lain sama pola nya) -->
+<div id="bandung" class="city">
+<h2>Bandung</h2>
+<img src="bandung.JPG">
+
+<p><b>Sejarah Kota:</b><br>
+Bandung berkembang pesat sejak abad ke-19 ketika pemerintah kolonial Belanda membangun jalur transportasi dan menjadikannya pusat administrasi serta rekreasi. Kota ini dikenal sebagai “Paris van Java” karena keindahan tata kota dan gaya hidup masyarakatnya yang modern pada masa itu. Pada tahun 1955, Bandung menjadi tuan rumah Konferensi Asia Afrika yang mempertemukan negara-negara berkembang dan menjadi simbol penting perjuangan melawan kolonialisme. Hingga kini Bandung berkembang sebagai kota pendidikan, kreatif, dan destinasi wisata utama di Indonesia.
+</p>
+
+<h3>Wisata</h3>
+<div class="wisata">
+<img src="kawah-putih.JPG">
+<p><b>Kawah Putih:</b> Kawah Putih adalah sebuah tempat wisata di Jawa Barat yang terletak di Desa Alam Endah, Kecamatan Rancabali, Kabupaten Bandung, Jawa Barat yang terletak di kaki Gunung Patuha. Kawah putih merupakan sebuah danau yang terbentuk dari letusan Gunung Patuha. Tanah yang bercampur belerang di sekitar kawah ini berwarna putih, lalu warna air yang berada di kawah ini berwarna putih kehijauan, yang unik dari kawah ini adalah airnya kadang berubah warna. Danau Kawah Putih sendiri berada pada ketinggian 2194 m tapi luas total Danau Kawah Putih 25 ha yang dipakai wisata 5 ha dan lokasi kawah sendiri 3 ha.
+
+Perairannya yang berwarna biru kristal berubah dengan kondisi cuaca, dan dilapisi dengan pasir putih halus, memberikan pengunjung pengalaman dunia lain. Bahkan vegetasi di sekitar area ini sangat berbeda dengan yang di bawah.</p>
+</div>
+</div>
+
+<!-- DUPLIKASI UNTUK 9 KOTA LAIN -->
+<!-- Aku buat ringkas tapi tetap panjang & berbobot -->
+
+<div id="jakarta" class="city">
+<h2>Jakarta</h2>
+<img src="jakarta.JPG">
+<p><b>Sejarah Kota:</b> Jakarta adalah ibu kota Inodnesia yang dulunya merupakan pelabuhan kecil bernama Sunda Kalapa milik Kerajaan Sunda. Pada tahun 1527, wilayah ini direbut oleh Fatahillah dan dinamai Jayakarta, lalau pada 1619 dikuasai oleh VOC dan di ubah menjadi Batavia. Saat penduduk Jepang (1942-1945), namanya menjadi Jakarta, dan setelah Proklamasi Kemerdekaan Indonesia, kota ini resmi menjadi ibu kota Indonesia serta berkembang menjadi pusat pemerintahan, ekonomi, dan budaya.</p>
+<div class="wisata">
+<img src="monas.JPG">
+<p><b>Monas:</b> Monumen Nasional atau Monas adalah ikon utama kota Jakarta yang terletak di pusat ibu kota Indonesia. Monumen ini dibangun untuk mengenang perjuangan bangsa Indonesia dalam meraih kemerdekan dan mulai dibangun pada tahun 1961 pada masa pemerintahan Soekarno. 
+
+Monas memiliki tinggi sekitar 132 meter dan di puncak nya terdapat api emas yang melambangkan semangat perjuangan yang tidak pernah padam. Selain sebagai simbol nasional, Monas juga menjadi tempat wisata populer dengan museum sejarah di bagian bawah dan pelentaraan atas yang bisa di gunakan untuk melihat pemandangan kota Jakarta dari ketinggian.</p>
+</div>
+</div>
+
+<div id="medan" class="city">
+<h2>Medan</h2>
+<img src="MEDAN.JPG">
+<p><b>Sejarah Kota:</b> Medan adalah ibu kota Provinsi Sumatera Utara dan merupakan salah satu kota terbesar di Indonesia. Kota ini berkembang pesat sejak masa kolonial Belanda sebagai pusat perkebunan dan perdagangan, terutama tembakau. Medan dikenal sebagai kota multikultural karena dihuni oleh berbagi suku seperti Batak, Melayu, Tionghua, dan lainnya, sehingga memiliki kekayaan budaya dan kuliner yang beragam. Saat ini, Medan menjadi pusat ekonomi, pendidikan, dan transportasi penting di wilayah Sumatera.</p>
+<div class="wisata">
+<img src="DANAU-TOBA.JPG">
+<p><b>Danau Toba:</b> Danau Toba adalah danau vulkanik terbesar di dunia yang terletak di Sumateraa Utara, Indonesia. Danau ini terbentuk akibat letusan super dahsyat ribun tahun lalu dan memiliki pemandangan alam yang sangat indah. Di tengah nya terdapat Pulau Samosir yang juga menjadi destinasi wisata. Selain keindaahan alam, Danau Toba memiliki nilai budaya penting bagi masyarakat Batak yang tinggal di sekitar nya, sehingga menjadi salah satu tujuan wisata terkenal di Indonesia.</p>
+</div>
+</div>
+
+<div id="surabaya" class="city">
+<h2>Surabaya</h2>
+<img src="SURABAYA.JPG">
+<p><b>Sejarah Kota:</b> Surabaya adalah ibu kota Provinsi Jawa Timur dan merupakan kota terbesar kedua di Indonesia setelah Jakarta. Kota ini dikenal sebagai "Kota Pahlawan" karena peristiwa Pertempuran Surabaya yang menjadi simbol perjuangan rakyat Indonesia melawan penjajah. Surabaya berkembang sebagai pusat perdagangan, industri, dan pelabuhan penting di Indonesia, serta memiliki peran besar dalam sejarah kemerdekaaan dan perkembangan ekonomi negara.</p>
+<div class="wisata">
+<img src="TUGU-PAHLAWANN.JPG">
+<p><b>Tugu Pahlawan:</b> MTugu Pahlawan adalah monumen bersejarah yang terletak di Surabaya, Jawa Timur, dan menjadi simbol perjuangan rakyat Indonesia dalam melawan penjajah. Monumen ini dibangun untuk mengenang peristiwa Pertempuran Surabaya pada tahun 1945. Tugu ini memiliki tinggi sekitar 41 meter dan berbentuk seperti paku terbalik, melambangkan semangat juang para pahlawan. Di sekitarnya terdapat museum yang menyimpan berbagai benda dan informasi tentang perjuangan tersebut, sehingga menjadi tempat wisata edukatif sekaligus bersejarah.
+</p>
+</div>
+</div>
+
+<div id="makassar" class="city">
+<h2>Makassar</h2>
+<img src="MAKASSAR.JPG">
+<p><b>Sejarah Kota:</b> Makassar adalah ibu kota Provinsi Sulawesi Selatan dan merupakan salah satu kota terbesar di Indonesia bagian timur. Kota ini dikenal sebagai pusat perdagangan dan pelabuhan sejak dahulu, terutama karena peran pentingnya dalam jalur perdagangan di Indonesia. Makassar juga memiliki sejarah kuat dengan Kerajaan Gowa serta dikenal dengan objek wisata seperti Pantai Losari. Saat ini, Makassar berkembang sebagai pusat ekonomi, pendidikan, dan transportasi di kawasan timur Indonesia.
+</p>
+<div class="wisata">
+<img src="PANTAI-LOSARI.JPG">
+<p><b>Pantai Losari:</b> Pantai Losari adalah tempat wisata terkenal di kota Makassar yang berada di tepi laut. Pantai ini dikenal dengan pemandangan matahari terbenam yang indah dan menjadi tempat favorit untuk bersantai, berjalan-jalan, serta menikmati kuliner khas Makassar. Meskipun tidak memiliki pasir seperti pantai pada umumnya, Pantai Losari tetap ramai dikunjungi karena suasananya yang nyaman dan pemandangannya yang menarik.
+</p>
+</div>
+</div>
+
+<div id="semarang" class="city">
+<h2>Semarang</h2>
+<img src="SEMARANG.JPG">
+<p><b>Sejarah Kota:</b> Semarang adalah ibu kota Provinsi Jawa Tengah dan merupakan salah satu kota penting di Indonesia. Kota ini memiliki sejarah panjang sebagai pusat perdagangan sejak masa kolonial Belanda dan dikenal dengan kawasan kota tua yang masih memiliki bangunan bersejarah. Semarang juga terkenal dengan objek wisata seperti Lawang Sewu serta kuliner khas seperti lumpia. Saat ini, Semarang berkembang sebagai pusat ekonomi, pelabuhan, dan transportasi di Jawa Tengah.
+</p>
+<div class="wisata">
+<img src="LAWANG-SEWU.JPG">
+<p><b>Lawang Sewu:</b> Lawang Sewu adalah bangunan bersejarah yang terletak di Semarang, Jawa Tengah. Nama “Lawang Sewu” berarti “seribu pintu” karena bangunan ini memiliki banyak pintu dan jendela. Dibangun pada masa kolonial Belanda sebagai kantor perusahaan kereta api, gedung ini dikenal dengan arsitektur megah dan nilai sejarahnya. Selain menjadi objek wisata populer, Lawang Sewu juga sering dikaitkan dengan cerita misteri, sehingga menarik banyak pengunjung untuk berwisata sekaligus belajar sejarah.
+</p>
+</div>
+</div>
+
+<div id="padang" class="city">
+<h2>Padang</h2>
+<img src="PADANG.JPG">
+<p><b>Sejarah Kota:</b> Padang adalah ibu kota Provinsi Sumatera Barat dan dikenal sebagai pusat budaya Minangkabau. Kota ini memiliki sejarah sebagai pelabuhan penting sejak masa kolonial serta berkembang menjadi pusat perdagangan dan pendidikan. Padang juga terkenal dengan kuliner khasnya seperti Rendang yang mendunia. Selain itu, kota ini memiliki keindahan alam seperti pantai dan perbukitan yang menjadikannya salah satu destinasi menarik di Indonesia.
+</p>
+<div class="wisata">
+<img src="PANTAI-AIR-MANIS.JPG">
+<p><b>Pantai Air Manis:</b> Pantai Air Manis adalah pantai terkenal yang terletak di Padang, Sumatera Barat. Pantai ini dikenal dengan legenda Malin Kundang, yaitu cerita anak durhaka yang dikutuk menjadi batu, dan batu tersebut dipercaya berada di area pantai ini. Selain nilai cerita rakyatnya, Pantai Air Manis juga menawarkan pemandangan indah, ombak yang relatif tenang, serta suasana yang cocok untuk bersantai dan berwisata.
+</p>
+</div>
+</div>
+
+<div id="lombok" class="city">
+<h2>Lombok</h2>
+<img src="LOMBOK.JPG">
+<p><b>Sejarah Kota:</b> Lombok adalah sebuah pulau di Provinsi Nusa Tenggara Barat yang terkenal dengan keindahan alamnya. Pulau ini memiliki pantai-pantai yang indah, air laut jernih, serta pemandangan alam seperti Gunung Rinjani yang menjadi salah satu gunung tertinggi di Indonesia. Lombok juga dikenal dengan budaya suku Sasak serta destinasi wisata seperti Gili Trawangan yang populer di kalangan wisatawan.
+</p>
+<div class="wisata">
+<img src="PANTAI-KUTA.JPG">
+<p><b>Pantai Kuta:</b> Pantai Kuta Lombok adalah salah satu pantai indah yang terletak di Lombok, Nusa Tenggara Barat. Pantai ini terkenal dengan pasir putihnya yang unik seperti butiran merica serta air laut yang jernih. Suasananya masih relatif tenang dan alami dibandingkan pantai lain, sehingga cocok untuk bersantai, berenang, atau menikmati pemandangan. Pantai Kuta Lombok juga dikelilingi perbukitan yang menambah keindahan alamnya dan menjadi daya tarik wisatawan.
+</p>
+</div>
+</div>
+
+<div id="malang" class="city">
+<h2>Malang</h2>
+<img src="MALANG.JPG">
+<p><b>Sejarah Kota:</b> Malang adalah salah satu kota di Jawa Timur yang dikenal dengan udara sejuk karena letaknya di dataran tinggi. Kota ini memiliki sejarah panjang sejak masa kolonial Belanda, yang terlihat dari banyaknya bangunan bergaya Eropa yang masih terawat hingga sekarang. Malang berkembang menjadi pusat pendidikan dengan banyak sekolah dan universitas, serta menjadi tujuan wisata populer. Di sekitarnya terdapat berbagai tempat menarik seperti Gunung Bromo yang terkenal dengan pemandangan matahari terbitnya, serta kawasan wisata alam, taman, dan pantai di wilayah Malang Selatan. Selain itu, Malang juga dikenal dengan kuliner khas seperti bakso Malang dan apel Malang, serta suasana kota yang tenang dan nyaman untuk dikunjungi.
+</p>
+<div class="wisata">
+<img src="JATIM-PARK.JPG">
+<p><b>Jatim Park:</b> Jatim Park adalah tempat wisata populer yang terletak di Kota Batu, dekat Malang, Jawa Timur. Jatim Park merupakan taman rekreasi sekaligus edukasi yang memiliki berbagai wahana permainan, museum, dan atraksi menarik untuk semua usia.
+
+Di dalamnya terdapat beberapa area seperti Jatim Park 1 yang fokus pada edukasi dan permainan, Jatim Park 2 yang terkenal dengan Batu Secret Zoo dan Museum Satwa, serta Jatim Park 3 yang menghadirkan tema modern seperti dinosaurus dan teknologi. Tempat ini sangat cocok untuk liburan keluarga karena selain seru, juga memberikan pengetahuan.
+</p>
+</div>
+</div>
+
+<div id="papua" class="city">
+<h2>Papua</h2>
+<img src="PAPUA.JPG">
+<p><b>Sejarah Kota:</b> Papua adalah wilayah paling timur di Indonesia yang terkenal dengan kekayaan alam dan budayanya yang sangat beragam. Papua memiliki hutan hujan tropis yang luas, pegunungan tinggi, serta keanekaragaman hayati yang unik. Salah satu ikon alamnya adalah Puncak Jaya yang merupakan gunung tertinggi di Indonesia.
+
+Selain itu, Papua juga dikenal dengan budaya suku-suku asli yang masih menjaga tradisi mereka, seperti seni, tarian, dan adat istiadat. Dengan keindahan alam yang masih alami dan budaya yang khas, Papua menjadi salah satu wilayah yang sangat menarik untuk dipelajari maupun dikunjungi.
+</p>
+<div class="wisata">
+<img src="RAJA-AMPAT.JPG">
+<p><b>Raja Ampat:</b> Raja Ampat adalah salah satu destinasi wisata alam paling terkenal di Indonesia yang terletak di Papua Barat. Raja Ampat terdiri dari gugusan pulau-pulau kecil dengan pemandangan laut yang sangat indah, air jernih, serta terumbu karang yang kaya akan keanekaragaman hayati.
+
+Tempat ini dikenal sebagai salah satu lokasi menyelam terbaik di dunia karena memiliki banyak spesies ikan dan biota laut yang langka. Selain keindahan bawah laut, Raja Ampat juga menawarkan panorama pulau-pulau karst yang unik dan memukau. Karena keasliannya yang masih terjaga, Raja Ampat menjadi tujuan favorit wisatawan lokal maupun mancanegara.
+</p>
+</div>
+</div>
+
+</div>
+<footer class="credit">
+  <p>✨ Website ini dibuat oleh</p>
+  <h3> Callysta P (IX B) </h3>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
